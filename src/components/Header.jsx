@@ -1,8 +1,10 @@
+import logo from "../assets/jg-logo.png";
+
 function Header() {
   return (
     <header className="header">
       <a href="#home" className="logo">
-        João Gabriel
+        <img src={logo} alt="JG.dev" />
       </a>
 
       <nav>

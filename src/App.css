@@ -444,3 +444,15 @@
 .projeto-card .btn {
   display: inline-block;
 }
+
+.logo img {
+  width: 150px;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
