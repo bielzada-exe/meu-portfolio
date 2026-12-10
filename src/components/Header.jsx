@@ -1,0 +1,21 @@
+
+function Header() {
+  return (
+    <header className="header">
+      <a href="#home" className="logo">
+        João Gabriel
+      </a>
+
+      <nav>
+        <a href="#home" className="active">Início</a>
+        <a href="#services">Serviços</a>
+        <a href="#skills">Habilidades</a>
+        <a href="#education">Formação</a>
+        <a href="#experience">Experiência</a>
+        <a href="#contact">Contato</a>
+      </nav>
+    </header>
+  );
+}
+
+export default Header;
