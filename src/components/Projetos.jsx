@@ -2,6 +2,7 @@
 import { useState } from "react";
 import manual from "../assets/manual-estudante.png";
 import cineflix from "../assets/cineflix.png";
+import futquiz from "../assets/futquiz.png";
 
 const projetos = [
   {
@@ -22,6 +23,15 @@ const projetos = [
     categoria: "API",
     link: "https://cineflix-umber.vercel.app/",
   },
+  {
+    titulo: "FutQuiz",
+    descricao:
+      "Quiz interativo de futebol com perguntas sobre jogadores, clubes e Copas do Mundo.",
+    imagem: futquiz,
+    tecnologias: ["HTML", "CSS", "JavaScript"],
+    categoria: "JavaScript",
+    link: "https://futquiz-six.vercel.app/",
+  },
 ];
 
 function Projetos() {
@@ -40,7 +50,7 @@ function Projetos() {
       </div>
 
       <div className="projetos-filtros">
-        {["Todos", "React", "API"].map((item) => (
+        {["Todos", "React", "API", "JavaScript"].map((item) => (
           <button
             key={item}
             className={filtro === item ? "filtro ativo" : "filtro"}
