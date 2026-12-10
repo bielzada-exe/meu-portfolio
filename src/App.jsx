@@ -4,6 +4,7 @@ import Servicos from "./components/Servicos";
 import Habilidades from "./components/Habilidades";
 import Formacao from "./components/Formacao";
 import Experiencia from "./components/Experiencia";
+import Projetos from "./components/Projetos";
 import Contato from "./components/Contato";
 import "./App.css";
 
@@ -16,6 +17,7 @@ function App() {
       <Habilidades />
       <Formacao />
       <Experiencia />
+      <Projetos />
       <Contato />
     </>
   );

@@ -393,3 +393,54 @@
   background: #b74b4b;
   color: black;
 }
+
+.projetos {
+  min-height: 80vh;
+  padding: 10rem 9%;
+  background: #000;
+  text-align: center;
+}
+
+.projetos h2 {
+  font-size: 4rem;
+  margin-bottom: 5rem;
+}
+
+.projetos h2 span {
+  color: #b74b4b;
+}
+
+.projetos-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2.5rem;
+}
+
+.projeto-card {
+  background: #111;
+  border: 1px solid #b74b4b;
+  border-radius: 2rem;
+  padding: 3rem;
+  transition: 0.3s;
+}
+
+.projeto-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 20px #b74b4b44;
+}
+
+.projeto-card h3 {
+  font-size: 2.2rem;
+  margin-bottom: 2rem;
+}
+
+.projeto-card p {
+  font-size: 1.4rem;
+  color: #ccc;
+  line-height: 1.8;
+  margin-bottom: 3rem;
+}
+
+.projeto-card .btn {
+  display: inline-block;
+}
