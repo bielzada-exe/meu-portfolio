@@ -487,3 +487,159 @@
   border-radius: 2rem;
   font-size: 1.2rem;
 }
+
+
+
+.projetos {
+  min-height: 100vh;
+  padding: 10rem 8%;
+  background: #101010;
+}
+
+.projetos-titulo {
+  text-align: center;
+  margin-bottom: 5rem;
+}
+
+.projetos-titulo span {
+  color: #b74b4b;
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.projetos-titulo h2 {
+  font-size: 4rem;
+  color: white;
+  margin-top: 1rem;
+}
+
+.projetos-filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  border-bottom: 1px solid #444;
+  margin-bottom: 3rem;
+  padding-bottom: 1.5rem;
+}
+
+.filtro {
+  background: transparent;
+  color: #aaa;
+  border: none;
+  font-size: 1.4rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.filtro:hover,
+.filtro.ativo {
+  color: #b74b4b;
+}
+
+.projetos-container {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2.5rem;
+}
+
+.projeto-card {
+  background: #191919;
+  border: 1px solid #292929;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  transition: 0.3s;
+}
+
+.projeto-card:hover {
+  transform: translateY(-8px);
+  border-color: #b74b4b;
+  box-shadow: 0 0 20px #b74b4b33;
+}
+
+.projeto-img {
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+  border-radius: 0.5rem;
+  margin-bottom: 2rem;
+  border: 3px solid #b74b4b;
+}
+
+.projeto-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.projeto-card:hover .projeto-img img {
+  transform: scale(1.08);
+}
+
+.projeto-card h3 {
+  font-size: 1.8rem;
+  color: white;
+  margin-bottom: 1.2rem;
+}
+
+.projeto-card p {
+  font-size: 1.3rem;
+  color: #aaa;
+  line-height: 1.7;
+  min-height: 100px;
+  margin-bottom: 2rem;
+}
+
+.projeto-tecnologias {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-bottom: 2rem;
+}
+
+.projeto-tecnologias span {
+  background: #252525;
+  color: #b74b4b;
+  padding: 0.6rem 1rem;
+  border-radius: 0.5rem;
+  font-size: 1.1rem;
+}
+
+.projeto-link {
+  display: inline-block;
+  background: #b74b4b;
+  color: white;
+  padding: 0.9rem 1.5rem;
+  border-radius: 0.5rem;
+  font-size: 1.3rem;
+  transition: 0.3s;
+}
+
+.projeto-link:hover {
+  background: #963a3a;
+}
+
+@media (max-width: 900px) {
+  .projetos-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .projetos {
+    padding: 7rem 5%;
+  }
+
+  .projetos-container {
+    grid-template-columns: 1fr;
+  }
+
+  .projetos-titulo h2 {
+    font-size: 3rem;
+  }
+
+  .projetos-filtros {
+    gap: 1.5rem;
+  }
+}
